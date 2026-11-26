@@ -168,26 +168,6 @@ In particular, I practised:
 - Using slicers to make reports interactive
 - Presenting financial information in a clear business-oriented format
 
-## Future Improvements
-
-Possible next steps for the project include:
-
-- Adding more detailed month-over-month analysis
-- Creating year-over-year growth measures
-- Adding additional profitability KPIs
-- Improving the visual design and layout
-- Adding more interactive filters
-- Expanding the dashboard with additional business questions
-
-## Project Structure
-
-```text
-financial-dashboard/
-│
-├── financial-dashboard.pbix
-├── dashboard-screenshot.png
-└── README.md
-```
 
 ## Project Purpose
 
